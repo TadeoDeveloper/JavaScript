@@ -14,6 +14,7 @@ console.log(blockVar);
 console.log(blockLet);
 console.log(blockConst);
 }
+
 show();
 
 // Global scope
