@@ -17,3 +17,9 @@ function checkCountValue() {
 function displayCount() {
     document.getElementById('countDisplay').innerHTML = count; // Display the count in the HTML
 }
+
+function resetFollowers() {
+    count = 0;
+    displayCount();
+    alert("The followers count has been reset.");
+}
